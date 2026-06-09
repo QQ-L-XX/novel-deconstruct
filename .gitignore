@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Temporary files
+_temp_font.*
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# Output
+*.html
+novel_fetch_output/
