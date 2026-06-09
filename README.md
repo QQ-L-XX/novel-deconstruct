@@ -29,7 +29,7 @@
 
 ```bash
 # 克隆到 Claude Code 技能目录
-git clone https://github.com/modoojunko/novel-deconstruct.git \
+git clone https://github.com/QQ-L-XX/novel-deconstruct.git \
   ~/.claude/skills/novel-deconstruct
 ```
 
